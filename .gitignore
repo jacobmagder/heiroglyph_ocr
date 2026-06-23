@@ -1,0 +1,16 @@
+# Ignore dataset directories (too large for GitHub)
+hiero_work/raw/
+hiero_work/preview/
+hiero_work/split/
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore environment folders
+hiero-env/
+.env/
+venv/
